@@ -1,1 +1,1 @@
-The bot gives introductory information about the shelter: a location, operation hours, the admission rules of the shelter, the rules for being inside and communicating with the animal.
+The bot gives an introductory information about the shelter: a location, map's directions, operation hours, the admission rules of the shelter, the rules for being inside and communicating with the animal.
