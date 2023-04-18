@@ -1,1 +1,0 @@
-[ShelterPetsBot](https://t.me/ShelterPetsBot)
